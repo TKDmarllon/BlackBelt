@@ -366,7 +366,7 @@
         "tecnicas": [
           { "nome": "Ap Bal Pitro Chagui", "descricao": "Com o pé da frente, chute com a bola do pé (metatarso) torcido para fora." },
           { "nome": "Dwit Bal Twio Tora Dwit Chagui", "descricao": "Com o pé de trás, chute giratório por trás com o calcanhar e saltando." },
-          { "nome": "Ap Bal Yop + Tora Yop + Tora Pakkat", "descricao": "Com o pé da frente, chute lateral com a faca do pé + chute giratório para frente com a faca do pé + chute giratório com a faca do pé." },
+          { "nome": "Ap Bal Yop + Tora Yop + Dwit Bal Twio Tora Dwit Chagui", "descricao": "Com o pé da frente, chute lateral com a faca do pé + chute giratório para frente com a faca do pé + Com o pé de trás, chute giratório por trás com o calcanhar e saltando." },
           { "nome": "Ap Bal Dollyo + Ap Bal Miro + Ap Bal Naeryo", "descricao": "Com o pé da frente, chute semicircular com o peito do pé + chute frontal com o calcanhar + chute descendente com o calcanhar." }
         ]
       },
